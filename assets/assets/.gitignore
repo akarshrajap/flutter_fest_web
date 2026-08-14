@@ -1,0 +1,5 @@
+# Ignore environment and log files in this assets folder
+.env
+*.log
+# keep placeholder if needed
+!.gitkeep

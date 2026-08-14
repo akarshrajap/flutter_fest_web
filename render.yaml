@@ -1,0 +1,7 @@
+services:
+  - type: static_site
+    name: flutter-kle-fest
+    env: static
+    branch: main
+    buildCommand: flutter build web
+    publishPath: build/web
